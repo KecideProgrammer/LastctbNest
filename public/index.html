@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Блог</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Блог</h1>
+    <div id="user-info" hidden>
+      <span id="user-name"></span>
+      <button id="logout-button">Выйти</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="auth-section">
+      <form id="register-form">
+        <h2>Регистрация</h2>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="text" name="username" placeholder="Имя (от 3 символов)" minlength="3" required>
+        <input type="password" name="password" placeholder="Пароль (от 6 символов)" minlength="6" required>
+        <button type="submit">Зарегистрироваться</button>
+      </form>
+
+      <form id="login-form">
+        <h2>Вход</h2>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Пароль" required>
+        <button type="submit">Войти</button>
+      </form>
+    </section>
+
+    <section id="post-form-section" hidden>
+      <form id="post-form">
+        <h2>Новый пост</h2>
+        <input type="text" name="title" placeholder="Заголовок" minlength="3" required>
+        <textarea name="content" placeholder="Текст поста" minlength="5" rows="4" required></textarea>
+        <button type="submit">Опубликовать</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Посты</h2>
+      <div id="posts"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
